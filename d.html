@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Seetu 💗</title>
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Trebuchet MS', sans-serif;
+  color: #fff0f6;
+  background:
+    radial-gradient(ellipse at top left, #75405f 0%, transparent 50%),
+    radial-gradient(ellipse at bottom right, #554078 0%, transparent 50%),
+    linear-gradient(135deg, #291729, #45243e, #302442);
+  overflow-x: hidden;
+}
+
+body:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(#ffffff65 2px, transparent 2px);
+  background-size: 35px 35px;
+  z-index: 0;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 25px 16px;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.page.active {
+  display: flex;
+  animation: appear .6s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+  width: 100%;
+  max-width: 550px;
+  padding: 40px 28px;
+  text-align: center;
+  border-radius: 30px;
+  background: rgba(255, 225, 240, 0.13);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.3);
+  box-shadow: 0 15px 50px #00000045;
+}
+
+h1 {
+  color: #ff9fc9;
+  font-size: clamp(38px, 8vw, 54px);
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+h2 {
+  color: #ffc1df;
+  font-size: clamp(28px, 6vw, 36px);
+  line-height: 1.3;
+}
+
+p {
+  font-size: clamp(19px, 4vw, 22px);
+  line-height: 1.9;
+  color: #ffe4f0;
+  font-weight: 500;
+}
+
+.emoji {
+  font-size: 65px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+button {
+  border: 0;
+  padding: 16px 28px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 8px;
+  transition: .2s;
+}
+
+button:hover {
+  transform: scale(1.06);
+}
+
+.next {
+  color: white;
+  background: linear-gradient(135deg, #f58bb5, #d45e98);
+  box-shadow: 0 5px 20px #e69cbd55;
+}
+
+.photo {
+  width: 100%;
+  max-width: 360px;
+  height: 390px;
+  object-fit: cover;
+  border: 9px solid white;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px #00000045;
+  transform: rotate(-2deg);
+}
+
+.caption {
+  color: #ffc0dc;
+  font-size: 21px;
+  font-weight: bold;
+  margin: 18px;
+}
+
+.small {
+  font-size: 16px;
+  color: #e9bfd5;
+}
+
+#choiceArea {
+  position: relative;
+  height: 170px;
+  margin-top: 30px;
+}
+
+.choice {
+  min-width: 145px;
+  position: absolute;
+  top: 20px;
+  font-size: 19px;
+}
+
+#aniket {
+  left: 8%;
+  background: #fff0f6;
+  color: #bc5786;
+  border: 2px solid #f3c7dc;
+}
+
+#seetu {
+  right: 8%;
+  background: linear-gradient(135deg, #f58bb5, #d45e98);
+  color: white;
+}
+
+#result {
+  display: none;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 20px;
+  background: rgba(255, 220, 237, 0.16);
+  border: 1px solid #ffffff45;
+  animation: appear .6s ease;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  animation: float 5s linear forwards;
+  z-index: 10;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Extra readability on small phones */
+@media (max-width: 480px) {
+  .card {
+    padding: 32px 20px;
+  }
+
+  p {
+    font-size: 19px;
+  }
+
+  h1 {
+    font-size: 39px;
+  }
+
+  .photo {
+    height: 340px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active">
+<div class="card">
+  <span class="emoji">🎀✨</span>
+  <p>ATTENTION SEETU!</p>
+  <h1>Happy New Year! 2027  💗</h1>
+  <p>
+    Helloooo Setuuu 🥹<br>
+    Mene tumhare liye kuchh banaya hai .
+  </p>
+  <button class="next" onclick="go(1)">
+    Open your surprise 💌
+  </button>
+  <p class="small">Made with love, especially for you.</p>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+<div class="card">
+  <span class="emoji">🥰</span>
+  <h2>First things first...</h2>
+  <p>
+   Tumne mujh bahut kuchh shikhaya jeevan mei! bahut bahut dhanyabad
+    <br><br>
+    I hope this year brings you happiness,
+    success, crazy adventures and countless reasons
+    to smile.
+    <br><br>
+    And obviously, I hope I get to annoy you
+    throughout the year. 😂
+  </p>
+  <button class="next" onclick="go(2)">Show me our memories 📸</button>
+</div>
+</section>
+
+<!-- PAGE 3: COUPLE PHOTO -->
+<section class="page">
+<div class="card">
+  <p>MEMORY NUMBER 01</p>
+  <h2>Us ❤️</h2>
+  <img class="photo" src="images/us-together.jpeg"
+       alt="Our picture together">
+  <p class="caption">Hehehe My favourite kind of company.</p>
+  <p>
+    One picture, a thousand little feelings.
+    Here's to making many more memories together.
+  </p>
+  <button class="next" onclick="go(3)">Next memory 🌷</button>
+</div>
+</section>
+
+<!-- PAGE 4: ROSE -->
+<section class="page">
+<div class="card">
+  <p>MEMORY NUMBER 02</p>
+  <h2>A little rose 🌹</h2>
+  <img class="photo" src="images/rose-kitkat.webp"
+       alt="Rose and KitKat">
+  <p class="caption">Happy moment on my life.</p>
+  <p>
+    Mujhe abhi bhi yad h kisi ne mujhe pahli baar flower diya. ❤️
+  </p>
+  <button class="next" onclick="go(4)">One more! 😂</button>
+</div>
+</section>
+
+<!-- PAGE 4: ROSE -->
+<section class="page">
+<div class="card">
+  <p>MEMORY NUMBER 03</p>
+  <h2>Smart seetu 🌹</h2>
+  <img class="photo" src="images/smart-seetu.jpeg"
+       alt="Smart seetu">
+  <p class="caption">Danger seetu!</p>
+  <p>
+   Apne seetu se jayda cute koi ni Hehehe. ❤️
+  </p>
+  <button class="next" onclick="go(5)">One more! 😂</button>
+</div>
+</section>
+
+<!-- PAGE 5: NINJA SEETU -->
+<section class="page">
+<div class="card">
+  <p>MEMORY NUMBER 04</p>
+  <h2>Introducing...</h2>
+  <h1>NINJA SEETU 🥷</h1>
+  <img class="photo" src="images/ninja-seetu.webp"
+       alt="Ninja Seetu jumping">
+  <p class="caption">Gravity: 0. Seetu: 100.</p>
+  <p>
+    Tum yeah sab kar kese rahe ho?! 😭
+    <br>
+   Apni saktiya jimedari se istmal karna bahut jayda h .
+  </p>
+  <button class="next" onclick="go(6)">Last question 👀</button>
+</div>
+</section>
+
+<!-- PAGE 6: FINAL QUESTION -->
+<section class="page">
+<div class="card">
+  <span class="emoji">🥁💗</span>
+  <p>Ab sab se jaruri sawal </p>
+
+  <h1>Hum dono mei se kon jayda cute h ?</h1>
+
+  <p>
+  Soch samaj ke answer dena ni to pure saal 
+    mazze lenge. 😂
+  </p>
+
+  <div id="choiceArea">
+    <button class="choice" id="aniket">
+      Aniket 😎
+    </button>
+
+    <button class="choice" id="seetu"
+      onclick="answer('seetu')">
+      Seetu 🥰
+    </button>
+  </div>
+
+  <p id="hint" class="small">
+    Psst... choose wisely! 🙈
+  </p>
+
+  <div id="result">
+    <span class="emoji" id="resultEmoji">💗</span>
+    <h2 id="resultTitle"></h2>
+    <p id="resultText"></p>
+  </div>
+</div>
+</section>
+
+<script>
+let current = 0;
+
+const pages = document.querySelectorAll('.page');
+
+function go(n) {
+  pages[current].classList.remove('active');
+  current = n;
+  pages[current].classList.add('active');
+
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+const aniket = document.getElementById('aniket');
+const area = document.getElementById('choiceArea');
+
+const funnyMessages = [
+  "HAHA! Too slow! 😂",
+  "Aniket bhag raha h! 🏃",
+  "Ninja Seetu, pakdo aniket ko! 🥷",
+  "Ni pakad pa rahe ! 🙈",
+  "Are you sure you're the cutest? 😏",
+  "Aniket amar h ni pakad paoge ! 💨",
+  "NOOO, you can't catch me! 😂"
+];
+
+function runAway() {
+  const maxX = area.clientWidth - aniket.offsetWidth;
+  const maxY = area.clientHeight - aniket.offsetHeight;
+
+  aniket.style.left = Math.random() * maxX + 'px';
+  aniket.style.top = Math.random() * maxY + 'px';
+
+  document.getElementById('hint').innerText =
+    funnyMessages[Math.floor(Math.random()*funnyMessages.length)];
+}
+
+// Desktop: Aniket escapes from the mouse.
+// Mobile: she can try tapping him!
+
+aniket.addEventListener('pointerenter', function(e) {
+  if(e.pointerType === 'mouse') {
+    runAway();
+  }
+});
+
+aniket.addEventListener('click', function() {
+  answer('aniket');
+});
+
+function answer(person) {
+  document.getElementById('choiceArea').style.display = 'none';
+  document.getElementById('hint').style.display = 'none';
+
+  const result = document.getElementById('result');
+  result.style.display = 'block';
+
+  if(person === 'aniket') {
+    document.getElementById('resultEmoji').innerText = '😎❤️';
+
+    document.getElementById('resultTitle').innerText =
+      'HAHAHAHA! I KNEW IT!';
+
+    document.getElementById('resultText').innerText =
+      'Mummy sahi kahti thi mei hu hi cute! 😂❤️ Finally someone agrees with me!';
+
+  } else {
+    document.getElementById('resultEmoji').innerText = '🥹🌷';
+
+    document.getElementById('resultTitle').innerText =
+      'Bo to mera babu h hi , duniya mei sabse cute ';
+
+    document.getElementById('resultText').innerText =
+      'YOU ARE THE BEST PERSON, SEETU! The cutest, the sweetest and someone I am genuinely lucky to have in my life. I LOVE YOU! ❤️';
+  }
+
+  for(let i=0;i<45;i++) {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerText = ['💗','💕','❤️','✨','🌸'][Math.floor(Math.random()*5)];
+    heart.style.left = Math.random()*100+'vw';
+    heart.style.fontSize = (18+Math.random()*20)+'px';
+    heart.style.animationDuration = (3+Math.random()*4)+'s';
+
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),7000);
+  }
+}
+</script>
+
+</body>
+</html>
