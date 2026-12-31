@@ -11,6 +11,56 @@
   box-sizing: border-box;
 }
 
+
+#lockScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #260b2e, #70204f, #301039);
+  padding: 20px;
+}
+
+.lock-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 25px;
+  text-align: center;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: white;
+  box-shadow: 0 10px 40px #0005;
+}
+
+.lock-card input {
+  width: 90%;
+  padding: 14px;
+  margin: 15px 0;
+  border-radius: 12px;
+  border: none;
+  font-size: 17px;
+  text-align: center;
+}
+
+.lock-card button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 14px;
+  background: #ff8cbd;
+  color: #42132e;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#errorMessage {
+  color: #ffd1e5;
+  font-weight: bold;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -209,6 +259,25 @@ button:hover {
 
 <body>
 
+<div id="lockScreen">
+  <div class="lock-card">
+    <div style="font-size:55px;">💗🔐</div>
+    <h1>Hey, Seetu! ❤️</h1>
+    <p>Someone has a little surprise for you...</p>
+    <p>But first, tell me our secret password 🤭</p>
+
+    <input
+      type="password"
+      id="passwordInput"
+      placeholder="Enter our secret password"
+    >
+
+    <button onclick="unlockWebsite()">Unlock My Surprise 💌</button>
+    <p id="errorMessage"></p>
+  </div>
+</div>
+
+
 <!-- PAGE 1 -->
 <section class="page active">
 <div class="card">
@@ -346,6 +415,18 @@ button:hover {
 </section>
 
 <script>
+
+function unlockWebsite() {
+  const password = document.getElementById("passwordInput").value;
+
+  if (password === "Cute_seetu") {
+    document.getElementById("lockScreen").style.display = "none";
+  } else {
+    document.getElementById("errorMessage").innerText =
+      "OOPS! Wrong password, meri jaan! 😂💗";
+  }
+}
+
 let current = 0;
 
 const pages = document.querySelectorAll('.page');
@@ -437,3 +518,4 @@ function answer(person) {
 
 </body>
 </html>
+
